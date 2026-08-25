@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#03081d">
+  <meta name="description" content="MusicPlanning réunit votre musique, votre temps, vos projets et votre prochain élan dans une expérience claire et harmonieuse.">
+  <meta property="og:title" content="MusicPlanning — Tout avance. Au même endroit.">
+  <meta property="og:description" content="Une expérience cohérente pour votre musique, votre planning, vos projets et votre carrière.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/brand/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MusicPlanning — Tout avance. Au même endroit.">
+  <meta name="twitter:description" content="Une expérience cohérente pour votre musique, votre planning, vos projets et votre carrière.">
+  <meta name="twitter:image" content="assets/brand/og.png">
+  <link rel="icon" href="assets/brand/icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+  <title>MusicPlanning — Tout avance. Au même endroit.</title>
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"></div>
+  <header class="site-header" data-header>
+    <a class="brand" href="#top" aria-label="MusicPlanning, retour en haut">
+      <img src="assets/brand/icon.png" alt="" width="42" height="42">
+      <span>MusicPlanning</span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-navigation" data-menu-button>
+      <span></span><span></span>
+      <span class="sr-only">Ouvrir le menu</span>
+    </button>
+    <nav id="site-navigation" class="site-nav" aria-label="Navigation principale" data-nav>
+      <a href="#vision">Vision</a>
+      <a href="#experience">Expérience</a>
+      <a href="#confiance">Confiance</a>
+      <a class="nav-cta" href="#experience">Découvrir</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span></span> Une seule dynamique. La vôtre.</p>
+        <h1 id="hero-title">Votre vie mérite<br><em>un seul rythme.</em></h1>
+        <p class="hero-lead">Musique, planning, projets et carrière se rejoignent dans une expérience pensée pour avancer sans perdre le fil.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#experience">Explorer l’expérience <span aria-hidden="true">↓</span></a>
+          <a class="button button-ghost" href="assets/pdfs/tout-avance.pdf" target="_blank" rel="noopener">Voir la campagne</a>
+        </div>
+        <div class="hero-notes" aria-label="Points clés">
+          <span>5 univers</span><i></i><span>1 espace</span><i></i><span>Votre validation</span>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-label="Aperçu de MusicPlanning">
+        <div class="orbit orbit-one" aria-hidden="true"></div>
+        <div class="orbit orbit-two" aria-hidden="true"></div>
+        <figure class="hero-card hero-card-back">
+          <img src="assets/images/musique.png" alt="Aperçu de l’espace musique de MusicPlanning">
+        </figure>
+        <figure class="hero-card hero-card-front">
+          <img src="assets/images/tout-avance.png" alt="Aperçu général de MusicPlanning">
+        </figure>
+        <div class="floating-chip chip-top"><b>Jour</b><span>08:03</span></div>
+        <div class="floating-chip chip-bottom"><b>Projet</b><span>Tout est visible</span></div>
+      </div>
+      <a class="scroll-cue" href="#vision"><span></span>Découvrir</a>
+    </section>
+
+    <section id="vision" class="vision section-shell">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span></span> L’essentiel, relié</p>
+        <h2>Moins de dispersion.<br><em>Plus d’élan.</em></h2>
+      </div>
+      <div class="vision-grid">
+        <article class="vision-card reveal">
+          <span class="vision-index">01</span>
+          <h3>Voir clair</h3>
+          <p>Passez du jour à l’année, organisez vos priorités et gardez les moments importants dans votre champ de vision.</p>
+        </article>
+        <article class="vision-card reveal">
+          <span class="vision-index">02</span>
+          <h3>Faire avancer</h3>
+          <p>Réunissez tâches, responsabilités, candidatures et décisions dans des espaces conçus pour l’action.</p>
+        </article>
+        <article class="vision-card reveal">
+          <span class="vision-index">03</span>
+          <h3>Rester vous</h3>
+          <p>Choisissez vos contenus et gardez la validation finale lorsque Gmail ou l’intelligence artificielle vous accompagnent.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="experience section-shell" aria-labelledby="experience-title">
+      <div class="experience-intro reveal">
+        <p class="eyebrow"><span></span> Cinq façons d’avancer</p>
+        <h2 id="experience-title">Une expérience.<br><em>Cinq perspectives.</em></h2>
+        <p>Sélectionnez un univers pour découvrir sa vidéo, son message et son affiche haute définition.</p>
+      </div>
+
+      <div class="concept-selector reveal" role="tablist" aria-label="Choisir un univers MusicPlanning">
+        <button class="concept-tab is-active" type="button" role="tab" aria-selected="true" data-concept="tout-avance">Tout avance</button>
+        <button class="concept-tab" type="button" role="tab" aria-selected="false" data-concept="temps-clair">Planning</button>
+        <button class="concept-tab" type="button" role="tab" aria-selected="false" data-concept="carriere">Carrière</button>
+        <button class="concept-tab" type="button" role="tab" aria-selected="false" data-concept="equipe">Équipe</button>
+        <button class="concept-tab" type="button" role="tab" aria-selected="false" data-concept="musique">Musique</button>
+      </div>
+
+      <div class="showcase reveal" data-showcase>
+        <div class="showcase-media">
+          <div class="media-glow" data-media-glow></div>
+          <video data-video controls playsinline preload="metadata" poster="assets/images/tout-avance.png">
+            <source src="assets/videos/tout-avance.mp4" type="video/mp4">
+            Votre navigateur ne peut pas lire cette vidéo.
+          </video>
+        </div>
+        <div class="showcase-copy" aria-live="polite">
+          <p class="showcase-number" data-number>01 / 05</p>
+          <h3 data-title>Tout avance.<br><em>Au même endroit.</em></h3>
+          <p data-description>Votre musique. Vos journées. Vos projets. Votre prochain poste. Réunissez ce qui vous fait avancer dans une expérience cohérente.</p>
+          <ul data-features>
+            <li>Musique et contenus</li>
+            <li>Planning et priorités</li>
+            <li>Projets et candidatures</li>
+          </ul>
+          <div class="showcase-actions">
+            <a class="button button-primary" data-pdf href="assets/pdfs/tout-avance.pdf" target="_blank" rel="noopener">Ouvrir l’affiche PDF</a>
+            <a class="text-link" data-image href="assets/images/tout-avance.png" target="_blank" rel="noopener">Voir l’image <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="manifesto">
+      <div class="manifesto-track" aria-hidden="true">
+        <span>Votre musique.</span><span>Votre temps.</span><span>Vos projets.</span><span>Votre prochain élan.</span>
+      </div>
+      <div class="manifesto-copy reveal">
+        <p>La technologie devrait simplifier votre attention, pas la fragmenter.</p>
+        <h2>MusicPlanning rassemble ce qui compte pour que vous puissiez choisir ce qui vient ensuite.</h2>
+      </div>
+    </section>
+
+    <section id="confiance" class="trust section-shell">
+      <div class="trust-card reveal">
+        <div>
+          <p class="eyebrow"><span></span> Clair jusque dans vos choix</p>
+          <h2>Utile par conception.<br><em>Humain par décision.</em></h2>
+        </div>
+        <div class="trust-copy">
+          <p>Les fonctions Gmail et intelligence artificielle sont facultatives. Les propositions générées restent à relire et à valider par l’utilisateur.</p>
+          <p>MusicPlanning déclare ne pas vendre les données et ne pas les utiliser pour sa propre publicité ciblée.</p>
+          <a class="text-link" href="https://sheldon-learning.github.io/musicplanning-policy/privacy-policy.html" target="_blank" rel="noopener">Lire la politique de confidentialité <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta section-shell reveal">
+      <img src="assets/brand/icon.png" alt="" width="76" height="76">
+      <p class="eyebrow"><span></span> MusicPlanning</p>
+      <h2>Tout avance.<br><em>Au même endroit.</em></h2>
+      <p>Une expérience cohérente pour organiser votre temps, vos contenus, vos projets et votre prochain objectif.</p>
+      <a class="button button-primary" href="#experience">Découvrir les cinq univers <span aria-hidden="true">↑</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#top">
+      <img src="assets/brand/icon.png" alt="" width="36" height="36">
+      <span>MusicPlanning</span>
+    </a>
+    <p>Fonctions et disponibilité selon la version et la plateforme.</p>
+    <div>
+      <a href="https://sheldon-learning.github.io/musicplanning-policy/privacy-policy.html" target="_blank" rel="noopener">Confidentialité</a>
+      <a href="#top">Retour en haut ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
+
